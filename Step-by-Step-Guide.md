@@ -1,6 +1,7 @@
 ![](https://i.imgur.com/CQz3D2g.png)  
-## Step-by-Step Guide  
-Principally written for non-unix-familiar users. If you are not familiar with how customization works, here is a detailed guide to set up Sierra Niegra on your computer. Note that this steps would work for any other themes out there.  
+
+
+This section is principally written for non-unix-familiar users. If you are not familiar with how customization works, here is a detailed guide to set up Sierra Niegra on your computer. Note that this steps would work for any other themes out there.  
 
 Or also, [here you can see a more straight to the point guide](https://github.com/thepante/setup/blob/master/readme-basic-howto.md).   
 
