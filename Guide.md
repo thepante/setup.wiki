@@ -64,6 +64,7 @@ Once you have the files, you have to copy them on your indicated directories [[â
 + **Icons Theme** - Extract the .zip you downloaded, and you going to see a folder called something like `Cupertino-macOS-iCons-4.6` - That folder you can rename or not, doesn't matter. Just copy it *(or move, whatever)* to your system Icons folder.
 + **Font** - You have downloaded a `.otf` file, that's a typography wich you need to put on your system Fonts folder.
 
+----
 
 ### 1.d. Selecting them  
 Now you have that all installed ready for you set to use.  
