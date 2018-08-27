@@ -23,7 +23,7 @@ Or also, [here you can see a more straight to the point guide](https://github.co
 ### Basic Concepts:
 + The paths are started with an **~** symbol that means *Home folder*. So if there is indicated to locate a directory `~/.local/share` it means `Home folder → .local → share` - Also notice the a dot before the name of a folder, is part of the name itself and it indicate to hide it to the user (you need to enable the `Show Hidden Files` option to actually see it, by pressing `ctrl+h` or activating the proper option on your file explorer preferences).  
 + From your Home folder, you can access to the folders to edit the visuals for your user account.
-+ A GTK theme can have itself the icons needed for use, or can use those from your system Icons theme. Thats can vary, is already done, is already indicated by the author of the theme.
++ A GTK theme can have itself the icons needed for use, or can use those from your system Icons theme. Thats can vary, is already done, is already indicated by the theme's author.
 + You need the app `Gnome-Tweaks` installed (to install: `sudo apt install gnome-tweak-tool` on your terminal). With this app you can select those themes, icons gtk and shell ones (cursors, fonts and wallpapers too). It's a must have app.
 + Gnome extensions *may be* require for better compatibility with some GTK themes. The theme Sierra Negra itself doesn't need any, but for have a setup with the exact same look of the pics, some extensions are needed.
 + Gnome extensions can be installed and managed from [extensions.gnome.org](https://extensions.gnome.org/)
