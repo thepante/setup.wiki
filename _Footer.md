@@ -1,0 +1,1 @@
+This repository its in a sharing-my-folders style. I'm new on this and learning on the run. But if you need some help with something about the files up here in this setup repo, feel free to contact me via Telegram :+1: [@fasito](https://t.me/fasito)
