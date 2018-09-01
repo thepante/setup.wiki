@@ -16,7 +16,7 @@ Using `infinality`, `freetype2` and `ms font installer` - TO WRITE...
 
 ## Secondary HDD and symlinks  
 * Using `sudo apt install ntfs-config` 
-* `sudo gedit /etc/fstab` - in the entry for `sda1` (second drive, storage one - my case): "defaults," argument to `defaults,exec,uid=1000,gid=1000` - if not, steam error with games download loop (`corrupt files` error).
+* `sudo gedit /etc/fstab` - in the entry for `sda1` (second drive, storage one - my case): "defaults," argument to `defaults,exec,uid=1000,gid=1000` - if not, steam error with games download loop (`corrupt files` error [ref.](https://github.com/ValveSoftware/steam-for-linux/issues/4800#issuecomment-271763278)).
 * ST3 local config and content linked to cloud service (_cloud.mail.ru_): `~/.config/sublime-text-3/Local` folder delete and replace with a link to synced folder to `/media/storage/Documentos/fpraffo@mail/SublimeText3/Local`.
 * Nautilus sidebar links to differents folders at storage drive.
 
