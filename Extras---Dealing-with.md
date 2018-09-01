@@ -1,0 +1,39 @@
+**Again:** this repo contains all the files from my setup. This is a way of sharing something, but also for my own backup of knowledge about how I finished setting up some things that I had to deal before.
+
+## Better font rendering   
+Using `infinality`, `freetype2` and `ms font installer` - TO WRITE...
+
+## Steam and Nvidia  
+1. Install [steam from .deb](https://store.steampowered.com/about/) and run, configure basics.
+2. Block and uninstall Nouveau open drivers, restart.
+3. Install [Nvidia drivers](https://www.nvidia.com/Download/driverResults.aspx/137276/en-us) from website: `sudo sh nvidia-drivers.run`.
+4. Restart, now can play. 
+
+## Windows auto placement  
+* `sudo apt install devilspie2`
+* On Gnome Tweaks app can add `devilspie2.desktop` on `Startup Applications` ([ref.](https://github.com/thepante/setup/tree/master/.config/autostart))
+* Using those basic scripts: [.lua files](https://github.com/thepante/setup/tree/master/.config/devilspie2)
+
+## Secondary HDD and symlinks  
+* Using `sudo apt install ntfs-config` 
+* `sudo gedit /etc/fstab` - in the entry for `sda1` (second drive, storage one - my case): "defaults," argument to `defaults,exec,uid=1000,gid=1000` - if not, steam error with games download loop (`corrupt files` error).
+* ST3 local config and content linked to cloud service (_cloud.mail.ru_): `~/.config/sublime-text-3/Local` folder delete and replace with a link to synced folder to `/media/storage/Documentos/fpraffo@mail/SublimeText3/Local`.
+* Nautilus sidebar links to differents folders at storage drive.
+
+## apt / Repositories  
+Manually added repositories. Order without relevance.  
+* [lp](https://launchpad.net/~no1wantdthisname/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:no1wantdthisname/ppa`
+* [lp](https://launchpad.net/~ubuntu-mozilla-daily/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:ubuntu-mozilla-daily/ppa` 
+* [lp](https://launchpad.net/~mc3man/+archive/ubuntu/mpv-tests) `sudo add-apt-repository ppa:mc3man/mpv-tests` 
+* [lp](https://launchpad.net/~teejee2008/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:teejee2008/ppa` 
+
+## nodejs/npm  
+* `sudo apt install nodejs` 
+* `sudo apt install npm`
+* `npm install -g npx`
+* Create `~/.config/configstore` 
+* Recheck permissions with user for: `~/.config/configstore`, `/usr/share/lib/node_modules`
+* `bower init` and complete
+* `bower install`
+* Now can install:  
+  - [transity](https://github.com/feramhq/transity) `npm install --global transity`
