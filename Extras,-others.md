@@ -2,7 +2,7 @@
 
 ## Better font rendering   
 - `sudo apt install ttf-mscorefonts-installer`
-- `sudo apt install freetype` _?_
+- `sudo apt install freetype2-demos`
 - `sudo apt install libfreetype6`
 - Download .deb of [fontconfig-infanility](https://software.opensuse.org/package/fontconfig-infinality)  
 
