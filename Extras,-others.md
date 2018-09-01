@@ -1,7 +1,10 @@
 **Again:** this repo contains all the files from my setup. This is a way of sharing something, but also for my own backup of knowledge about how I finished setting up some things that I had to deal before.
 
 ## Better font rendering   
-Using `infinality`, `freetype2` and `ms font installer` - TO WRITE...
+- `sudo apt install ttf-mscorefonts-installer`
+- `sudo apt install freetype` _?_
+- `sudo apt install libfreetype6`
+- Download .deb of [fontconfig-infanility](https://software.opensuse.org/package/fontconfig-infinality)  
 
 ## Steam and Nvidia  
 1. Install [steam from .deb](https://store.steampowered.com/about/) and run, configure basics.
@@ -35,5 +38,5 @@ Manually added repositories. Order without relevance.
 * Recheck permissions with user for: `~/.config/configstore`, `/usr/share/lib/node_modules`
 * `bower init` and complete
 * `bower install`
-* Now can install:  
+* Now can install eg:  
   - [transity](https://github.com/feramhq/transity) `npm install --global transity`
