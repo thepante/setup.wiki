@@ -34,6 +34,7 @@ Manually added repositories. Order without relevance.
 * [lp](https://launchpad.net/~ubuntu-mozilla-daily/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:ubuntu-mozilla-daily/ppa` 
 * [lp](https://launchpad.net/~mc3man/+archive/ubuntu/mpv-tests) `sudo add-apt-repository ppa:mc3man/mpv-tests` 
 * [lp](https://launchpad.net/~teejee2008/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:teejee2008/ppa` 
+* [lp](https://launchpad.net/%7Egraphics-drivers/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:graphics-drivers/ppa`
 
 ## nodejs/npm  
 * `sudo apt install nodejs` 
