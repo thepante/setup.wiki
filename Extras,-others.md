@@ -12,6 +12,11 @@
 3. Install [Nvidia drivers](https://www.nvidia.com/Download/driverResults.aspx/137276/en-us) from website: `sudo sh nvidia-drivers.run`.
 4. Restart, now can play. 
 
+## Games no min when focus loss  
+1. Edit `.profile` and add:
+2. `export SDL_VIDEO_MINIMIZE_ON_FOCUS_LOSS=0`
+3. Restart session
+
 ## Windows auto placement  
 * `sudo apt install devilspie2`
 * On Gnome Tweaks app can add `devilspie2.desktop` on `Startup Applications` ([ref.](https://github.com/thepante/setup/tree/master/.config/autostart))
