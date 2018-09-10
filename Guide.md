@@ -51,6 +51,8 @@ You will need have those resources on your computer. Download them.
 + **Icons Theme** - [Here](https://github.com/USBA/Cupertino-macOS-iCons/releases), download `Source code.zip`
 + **Font** - [Here](https://github.com/sahibjotsaggu/San-Francisco-Pro-Fonts/blob/master/SF-Pro-Display-Semibold.otf), click `Download` button
 + **Roboto family font** - [Here](https://fonts.google.com/specimen/Roboto?selection.family=Roboto), open '1 Family Selected' menu and then click on the download icon. *This font is used in the top panel when the Sierra Negra shell theme is selected.*
+  + **Alternative:** If you prefer, you can use [M+ 1c](https://mplus-fonts.osdn.jp/about-en.html) font instead of Roboto. Here is [another link](https://fonts2u.com/m-1c-regular.font).
+  + Shell theme has this font priority order for use: Roboto, M+ 1c, [Cantarell](https://fonts.google.com/specimen/Cantarell?selection.family=Cantarell).
 
 
 ---
