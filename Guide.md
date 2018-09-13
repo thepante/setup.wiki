@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/CQz3D2g.png)  
 
 
-This section is principally written for non-unix-familiar users. If you are not familiar with how customization works, here is a detailed guide to set up Sierra Niegra on your computer. Note that this steps would work for any other themes out there.  
+This section is principally written for non-unix-familiar users. If you are not familiar with how customization works, here is a detailed guide to set up Sierra Negra on your computer. Note that these steps would work for any other themes out there.  
 
 Or also, [here you can see a more straight to the point guide](https://github.com/thepante/setup/blob/master/readme-basic-howto.md).   
 
@@ -21,7 +21,7 @@ Or also, [here you can see a more straight to the point guide](https://github.co
 
 
 ### Basic Concepts:
-+ The paths are started with an **~** symbol that means *Home folder*. So if there is indicated to locate a directory `~/.local/share` it means `Home folder → .local → share` - Also notice the a dot before the name of a folder, is part of the name itself and it indicate to hide it to the user (you need to enable the `Show Hidden Files` option to actually see it, by pressing `ctrl+h` or activating the proper option on your file explorer preferences).  
++ The paths are started with an **~** symbol that means *Home folder*. So if there is indicated to locate a directory `~/.local/share` it means `Home folder → .local → share` - Also notice the a dot before the name of a folder, is part of the name itself and it indicates to hide it to the user (you need to enable the `Show Hidden Files` option to actually see it, by pressing `ctrl+h` or activating the proper option on your file explorer preferences).  
 + From your Home folder, you can access to the folders to edit the visuals for your user account.
 + A GTK theme can have itself the icons needed for use, or can use those from your system Icons theme. That can vary, is already done, is already indicated by the theme's author.
 + You need the app `Gnome-Tweaks` installed (to install: `sudo apt install gnome-tweak-tool` on your terminal). With this app you can select those themes, icons gtk and shell ones (cursors, fonts and wallpapers too). It's a must have app.
@@ -34,7 +34,7 @@ Or also, [here you can see a more straight to the point guide](https://github.co
 
 
 ### 1.a. Principal folders
-Those are the path to the folders your may going to use.  
+Those are the path to the folders you may go to use.  
 + **Applications theme (GTK)**: `~/.themes`
 + **Gnome Shell theme**: `~/.themes`
 + **Icons theme**: `~/.icons` 
@@ -73,7 +73,7 @@ Once you have the files, you have to copy them on your indicated directories [[�
 Now you have that all installed ready for you set to use.  
 
 1. Open `Gnome-Tweaks` (via a launcher or typing `gnome-tweaks` on terminal).
-2. On the `Appareance` section you can now click and select the `Applications` and `Icons` themes. Click on them and select those which you have recently installed (Sierra Negra and the MacOS icons).
+2. On the `Appearance` section you can now click and select the `Applications` and `Icons` themes. Click on them and select those which you have recently installed (Sierra Negra and the MacOS icons).
 3. Now there is also the `Shell` theme you can choose. But, maybe is disabled and you can't select none. So, you are needing the `User Themes` extension for Gnome, which you have to [install it from here](https://extensions.gnome.org/extension/19/user-themes/) (follow the instructions there). After that, reopen `Gnome Tweaks` and select the shell `Sierra Negra` 
 4. Now go to Fonts tab (also there on Gnome Tweaks) and select the proper:
    * Window Title: `Ubuntu Medium 11`
@@ -87,5 +87,65 @@ Now you have that all installed ready for you set to use.
 **Also you can select the windows buttons on the left. This option is on the "Windows" tab on the Gnome Tweaks app (search for that placement option).**
 
 ---
+
+# Extensions  
+The look of the desktop in the photos of this setup, are archive thanks to additional changes made by Gnome extensions.  
+Visit [extensions.gnome.org](https://extensions.gnome.org/) and follow that banner notice/warning which tell you that you need an addon. Install that addon, it does allow you to install and manage the extensions from there. 
+
+## Note that... 
+If the extension add icons to the top panel, those are going to be organized automatic per-install order.  
+Here I'm going to list and detail my extensions in use and its configurations one by one in one list, but **only those ones which affect the visuals to look just like the setup showed in the photos**. The order of this list is just alphabetically.  
+
+> _The rest of the extensions in use; are going to be in another page of the wiki, soon I hope._  
+> I'm going to improve this section...
+
+### [- Blyr](https://extensions.gnome.org/extension/1251/blyr/)
+> **This one isn't showed in the photo album**, but I'm using it. I use it to add blur effect only on the activities screen.  
+
+**My settings:**
+- Apply effect to - `Activities Screen`
+- Blur intensity - `10.0`
+- Activites background brightness - `0.70`
+
+### [- Dash to Dock](https://extensions.gnome.org/extension/307/dash-to-dock/)
+**My settings:**
+- Icon size - 24  
+_Pending to write..._
+ 
+### [- Datetime Fromat](https://extensions.gnome.org/extension/1173/datetime-format/)  
+**My settings:**  
+- Menu 'Date' - `%e %B %Y`
+- Menu 'Day' - _Not custom_
+- Status Bar - `%a %d %b | %H:%M`
+  
+ 
+### [- Dynamic Panel Transparency](https://extensions.gnome.org/extension/1011/dynamic-panel-transparency/)  
+**My settings:**  
+- Transition Speed - `163`
+- 'Foreground' tab - _Disabled the 3 options_
+- 'Background tab'
+  - Enable custom opacity - `activated`
+  - Maximized opacity - `100%`
+  - Unmaximized opacity - `40%`
+  - Enable custom panel color - `activated`
+  - Panel color - `#0F1419`
+  - Remove excess panel styling - `activated`
+  - Hide corners - `activated`
+  
+ 
+### [- Flippery Move Clock](https://extensions.gnome.org/extension/2/move-clock/)  
+No need options. It just moves the clock to the status menu area.
+  
+ 
+### [- Hide Shutdown Button](https://extensions.gnome.org/extension/1346/hide-shutdown-button/)  
+No need options. Just does what it says.
+  
+ 
+### [- ]()  
+**My settings:**  
+  
+
+
+
 
 _**IN PROGRESS... MORE CONTENT SOON**_
