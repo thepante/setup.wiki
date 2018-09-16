@@ -97,55 +97,32 @@ If the extension add icons to the top panel, those are going to be organized aut
 Here I'm going to list and detail my extensions in use and its configurations one by one in one list, but **only those ones which affect the visuals to look just like the setup showed in the photos**. The order of this list is just alphabetically.  
 
 > _The rest of the extensions in use; are going to be in another page of the wiki, soon I hope._  
-> I'm going to improve this section...
 
-### [- Blyr](https://extensions.gnome.org/extension/1251/blyr/)
-> **This one isn't showed in the photo album**, but I'm using it. I use it to add blur effect only on the activities screen.  
+---
 
-**My settings:**
-- Apply effect to - `Activities Screen`
-- Blur intensity - `10.0`
-- Activites background brightness - `0.70`
+![](https://i.imgur.com/jOe2m0L.png) 
 
-### [- Dash to Dock](https://extensions.gnome.org/extension/307/dash-to-dock/)
-**My settings:**
-- Icon size - 24  
-_Pending to write..._
+[**Blyr**](https://extensions.gnome.org/extension/1251/blyr/) **- Adds blur effects to activities screen (and panel if you want)**  
+Apply effect to: `Activities Screen`, Blur intensity: `10.0`, Activites background brightness: `0.70`.
+
+[**Dash to Dock**](https://extensions.gnome.org/extension/307/dash-to-dock/) **- Use the launcher as a dock**  
+Icon size: `24`, I have disabled the 'Show Applications icon' button. 'Use built-in theme' option disabled. `Shrink the dash: yes`, counter indicators as default, custom dash color disabled, custom opacity `fixed` at `15%`, and 'Force straight corner' enabled.
  
-### [- Datetime Fromat](https://extensions.gnome.org/extension/1173/datetime-format/)  
-**My settings:**  
-- Menu 'Date' - `%e %B %Y`
-- Menu 'Day' - _Not custom_
-- Status Bar - `%a %d %b | %H:%M`
+  ![](https://i.imgur.com/CF495EP.png)
+
+[**Datetime Format**](https://extensions.gnome.org/extension/1173/datetime-format/) **- Customize the format of the date and time in panel/calendar**   
+I have; Menu 'Date' as `%e %B %Y`, Menu 'Day' not customized, and Status Bar as `%a %d %b | %H:%M`.
   
  
-### [- Dynamic Panel Transparency](https://extensions.gnome.org/extension/1011/dynamic-panel-transparency/)  
-**My settings:**  
-- Transition Speed - `163`
-- 'Foreground' tab - _Disabled the 3 options_
-- 'Background tab'
-  - Enable custom opacity - `activated`
-  - Maximized opacity - `100%`
-  - Unmaximized opacity - `40%`
-  - Enable custom panel color - `activated`
-  - Panel color - `#0F1419`
-  - Remove excess panel styling - `activated`
-  - Hide corners - `activated`
+[**Dynamic Panel Transparency**](https://extensions.gnome.org/extension/1011/dynamic-panel-transparency/) **- Panel transparent except when a window is maximized**  
+I have: Transition Speed `163`, 'Foreground' tab  _Disabled the 3 options_, in 'Background tab'; Enable custom opacity `activated`, Maximized opacity at `100%`, Unmaximized opacity at `40%`, Enable custom panel color `activated`, Panel color `#0F1419`, Remove excess panel styling `activated`, Hide corners `activated`.
   
+  ![](https://i.imgur.com/qOKCOM4.png)
  
-### [- Flippery Move Clock](https://extensions.gnome.org/extension/2/move-clock/)  
-No need options. It just moves the clock to the status menu area.
+[**Flippery Move Clock**](https://extensions.gnome.org/extension/2/move-clock/) **- No need options. It just moves the clock to the status menu area.**
   
- 
-### [- Hide Shutdown Button](https://extensions.gnome.org/extension/1346/hide-shutdown-button/)  
-No need options. Just does what it says.
-  
- 
-### [- ]()  
-**My settings:**  
-  
+[**Hide Shutdown Button**](https://extensions.gnome.org/extension/1346/hide-shutdown-button/) **- No need options. Just does what it says.**
 
 
-
-
+--- 
 _**IN PROGRESS... MORE CONTENT SOON**_
