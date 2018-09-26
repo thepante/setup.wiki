@@ -3,7 +3,8 @@ The GTK theme is based on [Sierra](https://github.com/vinceliuice/Sierra-gtk-the
 
 To see more, you can check [the screenshots album here](https://imgur.com/a/hOpkPr4), or can [download theme here](https://github.com/thepante/setup/releases/).  
 ## Content  
-* [Basic short tutorial](https://github.com/thepante/setup/blob/master/readme-basic-howto.md)
-* [Non-unix-familiar users tutorial](https://github.com/thepante/setup/wiki/Guide)
+* [Theme - Basic short tutorial](https://github.com/thepante/setup/blob/master/readme-basic-howto.md)
+* [Theme - Non-unix-familiar users tutorial](https://github.com/thepante/setup/wiki/Guide)
+* [Bash with a Git custom detail](https://github.com/thepante/setup/wiki/Bash-git-customized)
   
  ![](https://i.imgur.com/Q3qqJI9.png)
