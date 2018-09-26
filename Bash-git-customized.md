@@ -13,7 +13,9 @@ Why color and not additional symbols (+, *, -, etc) to represent the status? Bec
 - `push` will do `git push`, I save to type 4 keys only, but anyways its convenient lol  
   
 **I had it in the `.bashrc` lines [#119 to #185](https://github.com/thepante/setup/blob/master/.bashrc#L119) the section related to that.**  
-  
+
+  ---
+
 # Git with symbol color  
 This dirty code for the `~/.bashrc` will add a simply color to the symbol, indicating the repo status. 
 ```bash   
@@ -88,4 +90,6 @@ And a basic `push` to do _git push_:
 alias push='git push'
 ```  
 
+---
+[**Here is all the .bashrc for reference.**](https://github.com/thepante/setup/blob/master/.bashrc)  
 **Remember to reload the file:** `source ~/.bashrc`
