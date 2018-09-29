@@ -5,6 +5,11 @@
 - `sudo apt install freetype2-demos`
 - `sudo apt install libfreetype6`
 - Download .deb of [fontconfig-infanility](https://software.opensuse.org/package/fontconfig-infinality)  
+- Fix emojis with download [latest TwemojiColor](https://github.com/eosrei/twemoji-color-font/releases) Linux release, open terminal and `cd` to that extracted folder, `sudo ./install.sh`
+   - **or PPA alternative:**
+   - `sudo apt-add-repository ppa:eosrei/fonts`
+   - `sudo apt update`
+   - `sudo apt install fonts-twemoji-svginot`
 
 ## Steam and Nvidia  
 1. Install [steam from .deb](https://store.steampowered.com/about/) and run, configure basics.
