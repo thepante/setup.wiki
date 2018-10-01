@@ -70,6 +70,6 @@ RandomizedDelaySec=30min
 Here `sudo EDITOR=gedit systemctl edit apt-daily.timer`  
   
 **Also check startup application list, and delay some:**  
-Launcher search for `Startup Applications`, edit those can delay with adding `sleep XX;` in _Command_, before the actual one that launch the app.
-* eg: `sleep 30; /opt/urserver/urserver-start --no-manager --no-notify`
+Launcher search for `Startup Applications`, edit those can delay with adding `sleep XX && ` in _Command_, before the actual one that launch the app.
+* eg: `sleep 30 && /opt/urserver/urserver-start --no-manager --no-notify`
 
