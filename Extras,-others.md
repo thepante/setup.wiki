@@ -51,4 +51,25 @@ Manually added repositories. Order without relevance.
 * `bower init` and complete
 * `bower install`
 * Now can install eg:  
-  - [transity](https://github.com/feramhq/transity) `npm install --global transity`
+  - [transity](https://github.com/feramhq/transity) `npm install --global transity`  
+  
+## Fix boot speed  
+Before and after test speed with `systemd-analize`
+ 1. Analize `systemd-analyze blame`
+ 2. Disable service slowing down - `sudo systemctl disable <service>`  
+
+In my case `apt-daily.service` wrongly there, so I have to delay it adding:  
+```bash
+# apt-daily timer configuration override
+[Timer]
+OnBootSec=15min
+OnUnitActiveSec=1d
+AccuracySec=1h
+RandomizedDelaySec=30min
+```
+Here `sudo EDITOR=gedit systemctl edit apt-daily.timer`  
+  
+**Also check startup application list, and delay some:**  
+Launcher search for `Startup Applications`, edit those can delay with adding `sleep XX;` before in _Command_.
+* eg: `sleep 30; /opt/urserver/urserver-start --no-manager --no-notify`
+
