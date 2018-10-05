@@ -5,6 +5,6 @@ To see more, you can check [the screenshots album here](https://imgur.com/a/hOpk
 ## Content  
 * [Theme - Basic short tutorial](https://github.com/thepante/setup/blob/master/readme-basic-howto.md)
 * [Theme - Non-unix-familiar users tutorial](https://github.com/thepante/setup/wiki/Guide)
-* [Bash with a Git custom detail](https://github.com/thepante/setup/wiki/Bash-git-customized)
+* [Bash with a Git custom detail - Messy code :-1: ](https://github.com/thepante/setup/wiki/Bash-git-customized)
   
  ![](https://i.imgur.com/Q3qqJI9.png)
