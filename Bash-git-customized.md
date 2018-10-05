@@ -11,8 +11,6 @@ Why color and not additional symbols (+, *, -, etc) to represent the status? Bec
 **Also, I use a couple of alias:**
 - `commit` represents `git add .` and then `git commit` commands. So I use for example: `commit fixed colors` and that will add new files (if) and make a commit with the message "fixed colors".
 - `push` will do `git push`, I save to type 4 keys only, but anyways its convenient lol  
-  
-**I had it in the `.bashrc` lines [#119 to #185](https://github.com/thepante/setup/blob/master/.bashrc#L119) the section related to that.** 
 
 ---
 
