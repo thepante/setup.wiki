@@ -74,11 +74,17 @@ Launcher search for `Startup Applications`, edit those can delay with adding `sl
 * eg: `sleep 30 && /opt/urserver/urserver-start --no-manager --no-notify`
 
 # zsh and spaceship prompt  
-Steps:
+Steps
 ```bash
 sudo apt install zsh git-core npm fonts-powerline
 sudo chown -R $USER /usr/local 
 npm install -g spaceship-prompt
 chsh -s $(which zsh)
 ```
-That's it! - Restart the terminal
+That's it! - Restart the terminal.  
+And to prevent/fix that error about insecure directories:  
+```bash
+cd /usr/local/share/zsh
+sudo chmod -R 755 ./site-functions
+sudo chown -R root:root ./site-functions
+```
