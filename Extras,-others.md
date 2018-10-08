@@ -77,6 +77,7 @@ Launcher search for `Startup Applications`, edit those can delay with adding `sl
 Steps:
 ```bash
 sudo apt install zsh git-core npm fonts-powerline
+sudo chown -R $USER /usr/local 
 npm install -g spaceship-prompt
 chsh -s $(which zsh)
 ```
