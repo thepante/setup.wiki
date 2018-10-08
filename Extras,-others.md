@@ -73,3 +73,11 @@ Here `sudo EDITOR=gedit systemctl edit apt-daily.timer`
 Launcher search for `Startup Applications`, edit those can delay with adding `sleep XX && ` in _Command_, before the actual one that launch the app.
 * eg: `sleep 30 && /opt/urserver/urserver-start --no-manager --no-notify`
 
+# zsh and spaceship prompt  
+Steps:
+```bash
+sudo apt install zsh git-core npm fonts-powerline
+npm install -g spaceship-prompt
+chsh -s $(which zsh)
+```
+That's it! - Restart the terminal
