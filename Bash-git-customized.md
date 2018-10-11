@@ -14,7 +14,7 @@ Why color and not additional symbols (+, *, -, etc) to represent the status? Bec
 
 ---
 
-> ### NOTE THAT THIS CODE IS REALLY MESSY -I'am noob- TRYING TO FIGURE OUT TO GET THIS WORKING AS EXPECTED...
+ ### NOTE THAT THIS CODE IS REALLY MESSY -noob- AND I'M NOT USING BASH SHELL ANYMORE, SO I'M NOT GOING TO GET IT WORKING AS IT SHOULD FOR A WHILE
 
   ---
 
