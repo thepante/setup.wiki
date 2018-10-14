@@ -6,10 +6,11 @@ To see more, you can check [the screenshots album here](https://imgur.com/a/hOpk
 ## Install theme  
 If you like this GTK theme, can [download latest release here](https://github.com/thepante/setup/releases/). 
 
-Or install using terminal with Git: 
+Or install it directly using wget:  
 ```bash
-git clone https://github.com/thepante/setup.git && cd setup/.themes && mv "Sierra Negra" ~/.themes && cd ../.. && rm -rf setup
+wget https://github.com/thepante/setup/archive/master.zip && unzip master.zip && cd setup-master/.themes && mv "Sierra Negra" ~/.themes && cd ../.. && rm -r setup-master & rm master.zip
 ```
+
 ## Content  
 * [Theme - Basic short tutorial](https://github.com/thepante/setup/blob/master/readme-basic-howto.md)
 * [Theme - Non-unix-familiar users tutorial](https://github.com/thepante/setup/wiki/Guide)
