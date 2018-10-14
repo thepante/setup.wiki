@@ -4,12 +4,13 @@ The GTK theme is based on [Sierra](https://github.com/vinceliuice/Sierra-gtk-the
 To see more, you can check [the screenshots album here](https://imgur.com/a/hOpkPr4).
 
 ## Install theme  
-If you like this GTK theme, can [download latest release here](https://github.com/thepante/setup/releases/). 
+If you like this GTK3/shell theme, can [download latest release here](https://github.com/thepante/setup/releases/). 
 
 Or install it directly using wget:  
 ```bash
 wget https://github.com/thepante/setup/archive/master.zip && unzip master.zip && cd setup-master/.themes && mv "Sierra Negra" ~/.themes && cd ../.. && rm -r setup-master & rm master.zip
 ```
+
 
 ## Content  
 * [Theme - Basic short tutorial](https://github.com/thepante/setup/blob/master/readme-basic-howto.md)
