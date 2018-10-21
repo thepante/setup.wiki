@@ -15,6 +15,5 @@ wget https://github.com/thepante/setup/archive/master.zip && unzip master.zip &&
 ## Content  
 * [Theme - Basic short tutorial](https://github.com/thepante/setup/blob/master/readme-basic-howto.md)
 * [Theme - Non-unix-familiar users tutorial](https://github.com/thepante/setup/wiki/Guide)
-* [Bash with a Git custom detail - Messy code :-1: ](https://github.com/thepante/setup/wiki/Bash-git-customized)
   
  ![](https://i.imgur.com/Q3qqJI9.png)
