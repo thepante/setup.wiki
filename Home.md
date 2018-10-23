@@ -13,7 +13,7 @@ wget https://github.com/thepante/setup/archive/master.zip && unzip master.zip &&
 
 
 ## Content  
-* [Theme - Basic short tutorial](https://github.com/thepante/setup/blob/master/readme-basic-howto.md)
+* [Theme - Basic short tutorial](https://github.com/thepante/setup/wiki/Basic)
 * [Theme - Non-unix-familiar users tutorial](https://github.com/thepante/setup/wiki/Guide)
   
  ![](https://i.imgur.com/Q3qqJI9.png)
