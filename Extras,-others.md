@@ -88,3 +88,10 @@ cd /usr/local/share/zsh
 sudo chmod -R 755 ./site-functions
 sudo chown -R root:root ./site-functions
 ```
+
+# ! Mandatory ethernet drivers  
+Check ethernet adapter driver version with `sudo ethtool -i enp3s0`  
+If it is r8169, should install correct one, r8168
+```bash
+sudo apt install r8168-dkms
+```
