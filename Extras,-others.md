@@ -42,6 +42,18 @@ Manually added repositories. Order without relevance.
 * [lp](https://launchpad.net/~teejee2008/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:teejee2008/ppa` 
 * [lp](https://launchpad.net/%7Egraphics-drivers/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:graphics-drivers/ppa`
 
+
+## apt-fast and auto-accept second confirmation  
+Only if I know that will depend on apt-fast under `apt` alias
+* Install [apt-fast](https://github.com/ilikenwf/apt-fast) 
+* And force yes the second confirmation:
+  * ```sudo gedit /etc/apt/apt.conf.d/90forceyes```
+  * Add and save: ```APT::Get::Assume-Yes "true";```  
+
+
+With that I will do ```sudo apt install package``` and only have to confirm the apt-fast dialog. Have config ```apt``` as global alias (```alias -g apt='apt-fast'```)
+
+
 ## nodejs/npm  
 * `sudo apt install nodejs` 
 * `sudo apt install npm`
