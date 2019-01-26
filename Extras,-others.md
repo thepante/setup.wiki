@@ -107,3 +107,11 @@ If it is r8169, should install correct one, r8168 | [ref.](https://www.unixblogg
 ```bash
 sudo apt install r8168-dkms
 ```
+
+# Enable share NTFS (secondary drive) over LAN, Samba  
+If needed check with `system-config-samba` if the folder is correctly shared  
+The _key_ issue was fixed with:  
+* `sudo gedit /etc/samba/smb.conf`
+* inside _[global]_ parameters need: `force user = pante`
+* `sudo service smbd restart`
+[ref.](https://forums.linuxmint.com/viewtopic.php?t=235233#p1250678)
