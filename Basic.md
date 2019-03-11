@@ -26,6 +26,6 @@ It will be updated with info about extensions
 ### Make software match the visuals
 + **Firefox** - If you are using its dark theme, I recommend use at least [the basic CSS corrections](https://github.com/thepante/setup/tree/master/.mozilla/firefox/X.default/chrome-option2) for fix it on GTK  
 + **Terminal** - Can import and use [this profile](https://raw.githubusercontent.com/thepante/setup/master/gterminal-sierranegra.dconf) (copy code, save as a file with `.dconf` extension, [import it](https://raw.githubusercontent.com/thepante/setup/master/gterminal-sierranegra-readme), remplace the ID with yours, ***check profiles ID*** first and use that 36 digit identification code) or if you want only match de background: color is `#0F1419`
-+ **Albert** - Have its own theme (`Sierranegra.qss`) - [Copy this file](https://github.com/thepante/setup/blob/master/.local/share/albert/org.albert.extension.externalextensions/themes/Sierranegra.qss) under that same path showed there. Remember it have to be a `.qss` file.
++ **Albert** - Have its own theme (`Sierranegra.qss`) - [Copy this file](https://github.com/thepante/setup/blob/0.5.1/.local/share/albert/org.albert.extension.externalextensions/themes/Sierranegra.qss) under that same path showed there. Remember it have to be a `.qss` file.
 
 ---
