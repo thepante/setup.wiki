@@ -115,3 +115,8 @@ The _key_ issue was fixed with:
 * inside _[global]_ parameters need: `force user = pante`
 * `sudo service smbd restart`
 [ref.](https://forums.linuxmint.com/viewtopic.php?t=235233#p1250678)
+
+# Use of Stow  
+Now using [stow](https://www.gnu.org/software/stow/) - install it.
+ 1. Go to `~/.repo` where's I get the repo clone
+ 2. `sudo stow --adopt setup`
