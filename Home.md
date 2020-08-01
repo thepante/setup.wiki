@@ -16,4 +16,4 @@ wget https://github.com/thepante/setup/archive/master.zip && unzip master.zip &&
 * [Theme - Basic short tutorial](https://github.com/thepante/setup/wiki/Basic)
 * [Theme - Non-unix-familiar users tutorial](https://github.com/thepante/setup/wiki/Guide)
   
- ![](https://i.imgur.com/Q3qqJI9.png)
+ ![Preview](https://i.imgur.com/2P4KyyV.png)
