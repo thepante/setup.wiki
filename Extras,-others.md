@@ -34,15 +34,6 @@
 * [Taskbook](https://github.com/klauscfhq/taskbook) folder `~/.taskbook` symlink to synced folder in `/media/storage/Documentos/fpraffo@mail/.taskbook` (_cloud.mail.ru_).
 * Nautilus sidebar links to differents folders at storage drive.
 
-## apt / Repositories  
-Manually added repositories. Order without relevance.  
-* [lp](https://launchpad.net/~no1wantdthisname/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:no1wantdthisname/ppa`
-* [lp](https://launchpad.net/~ubuntu-mozilla-daily/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:ubuntu-mozilla-daily/ppa` 
-* [lp](https://launchpad.net/~mc3man/+archive/ubuntu/mpv-tests) `sudo add-apt-repository ppa:mc3man/mpv-tests` 
-* [lp](https://launchpad.net/~teejee2008/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:teejee2008/ppa` 
-* [lp](https://launchpad.net/%7Egraphics-drivers/+archive/ubuntu/ppa) `sudo add-apt-repository ppa:graphics-drivers/ppa`
-
-
 ## apt-fast and auto-accept second confirmation  
 Only if I know that will depend on apt-fast under `apt` alias
 * Install [apt-fast](https://github.com/ilikenwf/apt-fast) 
@@ -68,11 +59,11 @@ With that I will do ```sudo apt install package``` and only have to confirm the 
 ## Fix boot speed  
 Before and after test speed with `systemd-analize`
  1. Analize `systemd-analyze blame`
- 2. Disable service slowing down - `sudo systemctl disable <service>`  
+ 2. Disable service slowing down - `sudo systemctl disable <service>`
 
 In my case `apt-daily.service` wrongly there, so I have to delay it adding:  
 ```bash
-# apt-daily timer configuration override
+## apt-daily timer configuration override
 [Timer]
 OnBootSec=15min
 OnUnitActiveSec=1d
@@ -85,7 +76,7 @@ Here `sudo EDITOR=gedit systemctl edit apt-daily.timer`
 Launcher search for `Startup Applications`, edit those can delay with adding `sleep XX && ` in _Command_, before the actual one that launch the app.
 * eg: `sleep 30 && /opt/urserver/urserver-start --no-manager --no-notify`
 
-# zsh and spaceship prompt  
+## Zsh and Spaceship prompt
 Steps
 ```bash
 sudo apt install zsh git-core npm fonts-powerline
@@ -93,30 +84,36 @@ sudo chown -R $USER /usr/local
 npm install -g spaceship-prompt
 chsh -s $(which zsh)
 ```
-That's it! - Restart the terminal.  
-And to prevent/fix that error about insecure directories:  
+That's it! - Restart the terminal.\
+And to prevent/fix that error about insecure directories:
 ```bash
 cd /usr/local/share/zsh
 sudo chmod -R 755 ./site-functions
 sudo chown -R root:root ./site-functions
 ```
 
-# ! Mandatory ethernet drivers  
-Check ethernet adapter driver version with `sudo ethtool -i enp3s0`  
+## ! Mandatory ethernet drivers
+Check ethernet adapter driver version with `sudo ethtool -i enp3s0`\
 If it is r8169, should install correct one, r8168 | [ref.](https://www.unixblogger.com/how-to-get-your-realtek-rtl8111rtl8168-working-updated-guide/)
 ```bash
 sudo apt install r8168-dkms
 ```
 
-# Enable share NTFS (secondary drive) over LAN, Samba  
-If needed check with `system-config-samba` if the folder is correctly shared  
+## Enable share NTFS (secondary drive) over LAN, Samba
+If needed check with `system-config-samba` if the folder is correctly shared.\
 The _key_ issue was fixed with:  
 * `sudo gedit /etc/samba/smb.conf`
 * inside _[global]_ parameters need: `force user = pante`
 * `sudo service smbd restart`
 [ref.](https://forums.linuxmint.com/viewtopic.php?t=235233#p1250678)
 
-# Use of Stow  
+## Use of Stow  
 Now using [stow](https://www.gnu.org/software/stow/) - install it.
  1. Go to `~/.repo` where's I get the repo clone
  2. `sudo stow --adopt setup`
+
+## Tilix config backup/restore
+```sh
+dconf dump /com/gexperts/Tilix/ > tilix.dconf
+dconf load /com/gexperts/Tilix/ < tilix.dconf
+```
