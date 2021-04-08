@@ -117,3 +117,16 @@ Now using [stow](https://www.gnu.org/software/stow/) - install it.
 dconf dump /com/gexperts/Tilix/ > tilix.dconf
 dconf load /com/gexperts/Tilix/ < tilix.dconf
 ```
+
+## Nvim Miramare theme fix invisible pair highlighting
+> I had the same problem, to solve edit `colors/miramare.vim` by deleting the `'reverse'` argument
+> 
+>```vim 
+> call s:HL('MatchParen', s:palette.none, s:palette.none, 'reverse')
+>```
+> 
+>```vim
+> " Fixed
+> call s:HL('MatchParen', s:palette.none, s:palette.none)
+>```
+From https://github.com/franbach/miramare/issues/17
