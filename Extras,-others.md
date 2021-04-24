@@ -92,9 +92,10 @@ sudo chmod -R 755 ./site-functions
 sudo chown -R root:root ./site-functions
 ```
 
-## ! Mandatory ethernet drivers
-Check ethernet adapter driver version with `sudo ethtool -i enp3s0`\
-If it is r8169, should install correct one, r8168 | [ref.](https://www.unixblogger.com/how-to-get-your-realtek-rtl8111rtl8168-working-updated-guide/)
+## ! Mandatory drivers for wifi adapter
+Check name: `lshw -C network`
+Check adapter driver version with `sudo ethtool -i name`\
+Old info: If it is r8169, should install correct one, r8168 | [ref.](https://www.unixblogger.com/how-to-get-your-realtek-rtl8111rtl8168-working-updated-guide/)
 ```bash
 sudo apt install r8168-dkms
 ```
