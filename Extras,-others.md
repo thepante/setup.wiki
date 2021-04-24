@@ -93,12 +93,28 @@ sudo chown -R root:root ./site-functions
 ```
 
 ## ! Mandatory drivers for wifi adapter
-Check name: `lshw -C network`
+Check name: `lshw -C network`<br>
 Check adapter driver version with `sudo ethtool -i name`\
-Old info: If it is r8169, should install correct one, r8168 | [ref.](https://www.unixblogger.com/how-to-get-your-realtek-rtl8111rtl8168-working-updated-guide/)
+Option 1: If it is r8169, should install correct one, r8168 | [ref.](https://www.unixblogger.com/how-to-get-your-realtek-rtl8111rtl8168-working-updated-guide/)
 ```bash
 sudo apt install r8168-dkms
 ```
+
+Option2: Check correct driver version in use ([src](https://askubuntu.com/questions/1144019/wi-fi-adapter-realtek-rtl8192cu-slow-speed-connection-0-5-mbit)):
+>```sh
+>lsmod | grep rtl
+>```
+>
+>Let's blacklist the last one:
+>
+>```sh
+>sudo -i 
+>modprobe -r rtl8192cu
+>echo "blacklist rtl8192cu"  >>  /etc/modprobe.d/blacklist.conf
+>exit
+>```
+>
+> Then restart your system
 
 ## Enable share NTFS (secondary drive) over LAN, Samba
 If needed check with `system-config-samba` if the folder is correctly shared.\
