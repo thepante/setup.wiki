@@ -1,1 +1,0 @@
-This repository its in a sharing-my-folders style. I'm new on this and learning on the run.
