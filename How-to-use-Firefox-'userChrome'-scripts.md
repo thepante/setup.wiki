@@ -7,7 +7,7 @@ You'll need to know the location of two directories: the *Firefox installation* 
 
 To check out where are them, in your address bar type `about:support` and press enter.<br>
 In `Application Basics` section you'll see:
-* `Profile Directory` → the actual path to your Firefox profile. Click that `Open Directory` button to open it.
+* `Profile Directory` → actual path to your Firefox profile. Click that `Open Directory` button to open it.
 * `Application Binary` → the path of your Firefox executable, such binary is located in the *Firefox installation* folder.
     The listed is the full path to the binary file to open the browser itself. Remove the final `\firefox.exe` or `/firefox` (depends on your operating system) and that's the path to the *Firefox Installation* folder.
 
@@ -21,7 +21,7 @@ In `Application Basics` section you'll see:
 
 > \* The `chrome` folder should be inside your *Firefox profile* directory. If it doesn't exists, just create it.<br>That folder is where all the custom css/js are going to be placed.
 
-You can see an example of the final files paths below on this page.
+You can see an example of the files final paths below on this page.
 
 ### With that done, you are ready to use custom scripts
 From now on, when Firefox is executed, it will load any `.uc.js` file that is inside your profile's `chrome` folder.<br>
